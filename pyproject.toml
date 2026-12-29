@@ -15,7 +15,7 @@ dependencies = [
     "requests==2.32.5",
     "semver==2.13.0",
     "smmap==5.0.0",
-    "urllib3==1.26.12",
+    "urllib3==2.8.0",
 ]
 
 [project.optional-dependencies]
