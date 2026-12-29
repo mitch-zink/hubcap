@@ -10,7 +10,7 @@ dependencies = [
     "dbt-fusion-package-tools>=0.21.5",
     "gitdb==4.0.9",
     "gitpython>=3.1.45",
-    "idna==3.4",
+    "idna==3.15",
     "pyyaml>=6.0.2",
     "requests==2.32.5",
     "semver==2.13.0",
